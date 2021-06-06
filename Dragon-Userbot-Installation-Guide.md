@@ -20,9 +20,6 @@
         <div class="ql-editor" contenteditable="false" dir="auto">
     <h3 data-placeholder="Title" data-label="Title">Download the Windows Subsystem for Linux distribution packages manually.</h3>
     <address data-placeholder="Your name" data-label="Author">made by @Yahikoro</address>
-    <h3>
-        Download the Windows Subsystem for Linux distribution packages manually(Read the manual before doing anything).
-    </h3>
     <blockquote>
         There are several scenarios where you might not be able (or want to) install <strong>WSL Linux </strong>distributions through the
         <a href="https://www.microsoft.com/ru-tj/store/b/home" target="_blank"><strong>Microsoft Store</strong></a>. Specifically, you might be using <strong>Windows Server</strong> or a Long Term Servicing (<strong>LTSC</strong>) version
