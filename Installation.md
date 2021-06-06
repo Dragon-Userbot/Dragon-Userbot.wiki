@@ -1,14 +1,14 @@
 <div>
 <h1>Dragon-Userbot Installation Guide</h1>
-<h3>•<a href='https://github.com/Dragon-Userbot/Dragon-Userbot/wiki/Installation/_edit#installing-on-windows'>
+<h3>•<a href='https://github.com/Dragon-Userbot/Dragon-Userbot/wiki/Installation/#installing-on-windows'>
         Installing on Windows
     </a><br>
     •
-    <a href='https://github.com/Dragon-Userbot/Dragon-Userbot/wiki/Installation/_edit#bot-installation-not-final-the-version'>
+    <a href='https://github.com/Dragon-Userbot/Dragon-Userbot/wiki/Installation/#bot-installation-not-final-the-version'>
         Installing on Linux
     </a><br>
     •
-    <a href='https://github.com/Dragon-Userbot/Dragon-Userbot/wiki/Installation/_edit#installing-on-vps-aws'>
+    <a href='https://github.com/Dragon-Userbot/Dragon-Userbot/wiki/Installation/#installing-on-vps-aws'>
         Installing on VPS (Amazon Web Services)
     </a><br>
 </h3>
